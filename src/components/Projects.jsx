@@ -10,9 +10,9 @@ const projects = [
       github: 'https://github.com/Akhileh123x/MY-NOTE-APP',
     },
     points: [
-      'Built a full-stack note-taking web app with complete CRUD — create, view, edit, and delete notes with a clean responsive UI.',
-      'Developed fast frontend with React + Vite and Tailwind CSS; integrated REST APIs via Axios for seamless backend communication.',
-      'Designed MongoDB schemas with Mongoose for persistent note storage; managed version control with Git and tested APIs with Postman.',
+      'Built full-stack CRUD note-taking app with React + Vite frontend and Express/MongoDB backend',
+      'Designed REST APIs with Axios integration and Mongoose schema modeling',
+      'Deployed with Git version control and API testing via Postman',
     ],
   },
   {
@@ -23,9 +23,9 @@ const projects = [
       github: 'https://github.com/Akhileh123x/mern-blog-app',
     },
     points: [
-      'Developed a full stack blogging platform with complete frontend development in React.js — dynamic routing, React Hooks, and a mobile-responsive UI built with Tailwind CSS.',
-      'Engineered RESTful APIs in Express.js with JWT authentication, authentication middleware for route-level authorization, bcrypt password hashing, and structured JSON error handling.',
-      'Designed MongoDB schemas with indexing; managed application-wide state with Redux; integrated a Generative AI API enabling users to draft post content with AI assistance.',
+      'Built JWT-authenticated blogging platform with React.js, Redux, and Tailwind CSS',
+      'Engineered REST APIs with Express.js — authentication middleware, bcrypt, and JSON error handling',
+      'Integrated AI-powered blog drafting and designed indexed MongoDB schemas',
     ],
   },
   {
@@ -37,13 +37,9 @@ const projects = [
       ieee: '#',
     },
     points: [
-      'Developed React.js frontend for blockchain-based e-voting system with responsive UI design.',
-      'Integrated MetaMask wallet for secure user authentication and wallet management.',
-      'Connected frontend to smart contracts using Web3.js and Truffle framework.',
-      'Learned Solidity and smart contract development for understanding blockchain architecture.',
-      'Gained practical knowledge of blockchain concepts, Ethereum network, and cryptographic security.',
-      'Collaborated with team on blockchain voting system ensuring immutability and security.',
-      'Published academic research paper at IEEE Xplore International Conference on Connected Intelligence (CI2A-2026).',
+      'Built React.js frontend for blockchain-based e-voting system with Web3.js + MetaMask integration',
+      'Wired frontend to Ethereum smart contracts via Truffle for tamper-proof voting',
+      'Published research paper at IEEE Xplore (CI2A-2026 International Conference)',
     ],
   },
   {
@@ -55,13 +51,9 @@ const projects = [
       github: '#',
     },
     points: [
-      'Developed a responsive e-commerce frontend application with modern component-based architecture using React.js and Tailwind CSS.',
-      'Built dynamic product browsing experience with real-time search, category-based filtering, and reusable product card components.',
-      'Implemented client-side routing with React Router, including Home, Products, Product Details, Cart, Checkout, and Payment pages.',
-      'Developed dynamic product details pages using route parameters and data-driven rendering with React Hooks.',
-      'Built shopping cart functionality with add-to-cart logic, shared state management, and live cart count updates across components.',
-      'Designed clean, mobile-responsive UI with promotional sections, offers, category exploration, and modern interactive layouts.',
-      'Applied core React concepts including components, props, useState, conditional rendering, event handling, list rendering, filtering, and state lifting.',
+      'Built responsive e-commerce frontend with React component architecture and Tailwind CSS',
+      'Implemented React Router across 6 pages with dynamic product details and cart state management',
+      'Added real-time search, category filtering, and conditional payment UI (Card/UPI/COD)',
     ],
   },
 ]

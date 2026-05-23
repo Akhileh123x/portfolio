@@ -89,24 +89,9 @@ export default function Education() {
                   date: 'Oct 2025',
                 },
                 {
-                  title: 'Google for Education AI Implementation Program — Student AI Masterclass',
-                  issuer: 'upEducators',
-                  date: 'Mar 2026',
-                },
-                {
-                  title: 'Ethics and Project Management Course Completion',
-                  issuer: 'Infosys Springguard',
-                  date: 'Feb 2026',
-                },
-                {
                   title: 'TCS ION Career Edge — Young Professional Program',
                   issuer: 'Tata Consultancy Services',
                   date: 'Nov 2025',
-                },
-                {
-                  title: 'Python Fundamentals Course Completion',
-                  issuer: 'Infosys Springguard',
-                  date: 'Feb 2023',
                 },
               ].map((cert) => (
                 <div

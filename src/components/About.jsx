@@ -41,22 +41,14 @@ export default function About() {
             transition={{ duration: 0.6, delay: 0.1 }}
           >
             <p className="text-text-muted leading-relaxed mb-4">
-              I'm a final-year B.E. Computer Science and Engineering student at
-              KCG College of Technology, Chennai, with a CGPA of 7.5. I'm
-              passionate about building full stack web applications that solve
-              real-world problems.
-            </p>
-            <p className="text-text-muted leading-relaxed mb-4">
-              I have hands-on experience developing and deploying two MERN stack
-              applications, including an IEEE-published blockchain-based voting
-              system. My technical toolkit spans React.js, Node.js, Express.js,
-              MongoDB, and modern frontend tools like Tailwind CSS and Framer
-              Motion.
+              B.E. CSE graduate passionate about full stack engineering. Built
+              production-ready MERN applications, an IEEE-published blockchain
+              project, and modern responsive web applications.
             </p>
             <p className="text-text-muted leading-relaxed">
-              I'm actively seeking a Full Stack / MERN Stack internship or
-              fresher role where I can contribute to impactful projects and
-              continue growing as a developer.
+              Currently seeking Full Stack Developer / MERN Stack Developer
+              roles where I can contribute to impactful products and grow as an
+              engineer.
             </p>
           </motion.div>
 

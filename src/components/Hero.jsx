@@ -14,7 +14,7 @@ export default function Hero() {
           transition={{ duration: 0.8, ease: 'easeOut' }}
         >
           <span className="inline-block px-4 py-1.5 mb-6 text-xs font-medium tracking-wider uppercase text-primary bg-primary/10 rounded-full border border-primary/20">
-            IEEE-published final-year B.E. CSE student
+            Full Stack Developer | MERN Stack Engineer
           </span>
         </motion.div>
 
@@ -36,9 +36,9 @@ export default function Hero() {
           transition={{ duration: 0.8, delay: 0.2, ease: 'easeOut' }}
           className="text-lg md:text-xl text-text-muted max-w-2xl mx-auto mb-10 leading-relaxed"
         >
-          Chennai, India — IEEE-published final-year B.E. CSE student with
-          production-deployed MERN applications. Seeking a Full Stack / MERN
-          Stack internship or fresher role.
+          I build scalable full stack web applications using React, Node.js,
+          Express, and MongoDB. IEEE-published developer actively seeking
+          software engineering opportunities.
         </motion.p>
 
         <motion.div
