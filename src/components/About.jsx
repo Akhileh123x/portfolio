@@ -21,7 +21,7 @@ export default function About() {
   const isInView = useInView(ref, { once: true, margin: '-100px' })
 
   return (
-    <section id="about" className="py-24 px-6">
+    <section id="about" className="py-16 px-6">
       <div className="max-w-6xl mx-auto">
         <SectionTitle>
           About{' '}
@@ -41,14 +41,15 @@ export default function About() {
             transition={{ duration: 0.6, delay: 0.1 }}
           >
             <p className="text-text-muted leading-relaxed mb-4">
-              B.E. CSE graduate passionate about full stack engineering. Built
-              production-ready MERN applications, an IEEE-published blockchain
-              project, and modern responsive web applications.
+              B.E. CSE graduate focused on frontend and full stack development
+              using React, Node.js, and modern JavaScript. Built multiple
+              production-deployed projects including a JWT-authenticated
+              blogging platform, an IEEE-published blockchain voting system, and
+              responsive e-commerce frontends.
             </p>
             <p className="text-text-muted leading-relaxed">
-              Currently seeking Full Stack Developer / MERN Stack Developer
-              roles where I can contribute to impactful products and grow as an
-              engineer.
+              Seeking Full Stack Developer opportunities where I can build
+              impactful products and grow as an engineer.
             </p>
           </motion.div>
 

@@ -14,7 +14,7 @@ export default function Hero() {
           transition={{ duration: 0.8, ease: 'easeOut' }}
         >
           <span className="inline-block px-4 py-1.5 mb-6 text-xs font-medium tracking-wider uppercase text-primary bg-primary/10 rounded-full border border-primary/20">
-            Full Stack Developer | MERN Stack Engineer
+            Full Stack Developer | React Engineer
           </span>
         </motion.div>
 
@@ -36,9 +36,9 @@ export default function Hero() {
           transition={{ duration: 0.8, delay: 0.2, ease: 'easeOut' }}
           className="text-lg md:text-xl text-text-muted max-w-2xl mx-auto mb-10 leading-relaxed"
         >
-          I build scalable full stack web applications using React, Node.js,
-          Express, and MongoDB. IEEE-published developer actively seeking
-          software engineering opportunities.
+          I build responsive full stack web applications with React, Node.js,
+          and MongoDB. IEEE-published developer focused on clean UI and
+          scalable backends.
         </motion.p>
 
         <motion.div
@@ -58,6 +58,13 @@ export default function Hero() {
             className="px-8 py-3 border border-surface-lighter hover:border-primary/50 text-text rounded-full text-sm font-medium transition-all"
           >
             About Me
+          </a>
+          <a
+            href="/resume.pdf"
+            target="_blank"
+            className="px-8 py-3 border border-accent/30 hover:border-accent text-accent rounded-full text-sm font-medium transition-all"
+          >
+            Download Resume
           </a>
         </motion.div>
 

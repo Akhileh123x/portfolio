@@ -4,19 +4,37 @@ import { motion, AnimatePresence } from 'framer-motion'
 const navLinks = [
   { label: 'About', href: '#about' },
   { label: 'Skills', href: '#skills' },
-  { label: 'Experience', href: '#experience' },
   { label: 'Projects', href: '#projects' },
   { label: 'Education', href: '#education' },
+  { label: 'Contact', href: '#contact' },
 ]
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false)
   const [menuOpen, setMenuOpen] = useState(false)
+  const [active, setActive] = useState('')
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 50)
     window.addEventListener('scroll', onScroll)
-    return () => window.removeEventListener('scroll', onScroll)
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            setActive(`#${entry.target.id}`)
+          }
+        })
+      },
+      { rootMargin: '-40% 0px -55% 0px' }
+    )
+
+    document.querySelectorAll('section[id]').forEach((el) => observer.observe(el))
+
+    return () => {
+      window.removeEventListener('scroll', onScroll)
+      observer.disconnect()
+    }
   }, [])
 
   return (
@@ -38,12 +56,16 @@ export default function Navbar() {
           AR
         </a>
 
-        <div className="hidden md:flex items-center gap-8">
+        <div className="hidden md:flex items-center gap-6">
           {navLinks.map((link) => (
             <a
               key={link.href}
               href={link.href}
-              className="text-sm text-text-muted hover:text-text transition-colors"
+              className={`text-sm transition-colors ${
+                active === link.href
+                  ? 'text-primary font-medium'
+                  : 'text-text-muted hover:text-text'
+              }`}
             >
               {link.label}
             </a>
@@ -87,7 +109,11 @@ export default function Navbar() {
                   key={link.href}
                   href={link.href}
                   onClick={() => setMenuOpen(false)}
-                  className="text-sm text-text-muted hover:text-text transition-colors py-2"
+                  className={`text-sm transition-colors py-2 ${
+                    active === link.href
+                      ? 'text-primary font-medium'
+                      : 'text-text-muted hover:text-text'
+                  }`}
                 >
                   {link.label}
                 </a>
